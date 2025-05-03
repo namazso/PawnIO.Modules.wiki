@@ -20,9 +20,9 @@ Once rebooted, ensure in System Informer that the driver successfully loaded:
 ```pawn
 #include <pawnio.inc>
 
-main() {
+NTSTATUS:main() {
     debug_print(''Hello World!'');
-    debug_print(''Running on %d'', get_arch());
+    debug_print(''Running on %d'', _:get_arch());
     return STATUS_SUCCESS;
 }
 ```
