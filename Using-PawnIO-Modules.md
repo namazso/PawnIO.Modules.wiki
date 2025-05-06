@@ -46,3 +46,13 @@ pawnio_execute(handle, "ioctl_hello", NULL, 0, NULL, 0, &ret_size);
 ## 7. Done
 
 Congratulations on integrating PawnIO! Please keep in mind that the example snippets here are pseudocode and lack error handling. Production use should include error handling and provide a more convenient wrapper both for PawnIO interfaces and interfaces of the modules.
+
+## Licensing considerations
+
+PawnIO comes with a variety of licenses for the available versions, even though the code is identical:
+
+- Official and unrestricted binary editions: Proprietary, however redistribution of installer is allowed.
+- Open source edition (source code only): GPL 2 with exception (PawnIO), LGPL 2.1 (PawnIOLib)
+- Custom licensing
+
+It is recommended that users are simply redirected to [pawnio.eu](https://pawnio.eu) for obtaining a copy . This allows any software from proprietary to GPL to implement PawnIO while end-users can opt to locally combine that software with the official PawnIO builds, as the builds are interface-compatible.
