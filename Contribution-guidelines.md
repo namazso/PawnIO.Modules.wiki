@@ -11,3 +11,5 @@ If you want to use the official PawnIO driver with a module, it needs to be merg
 - The module should avoid dynamic sized arrays wherever possible.
 - The module should be replacing WinRing0-like access, not proper first party drivers if those exist.
 - The pull request should provide reference code and/or datasheets.
+
+If you think your module fulfills all these, please open a PR!
