@@ -3,7 +3,7 @@
 - [System Informer](https://systeminformer.sourceforge.io/) for seeing if a driver is running.
 - [DebugView](https://learn.microsoft.com/en-us/sysinternals/downloads/debugview) for viewing debug prints.
 - [Pawn](https://www.compuphase.com/pawn/pawn.htm) for the Pawn compiler.
-- [PawnIO Unrestricted](https://github.com/namazso/PawnIO.Setup/releases/latest) for loading unsigned PawnIO modules.
+- [PawnIO](https://pawnio.eu) unrestricted edition for loading unsigned PawnIO modules.
 
 ## 2. Enable test signing
 
