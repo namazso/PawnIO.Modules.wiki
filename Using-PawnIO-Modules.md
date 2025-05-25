@@ -1,13 +1,13 @@
 ## 1. Find if and where PawnIO is installed
 
-Read the `Install_Dir` value from `HKEY_LOCAL_MACHINE\SOFTWARE\PawnIO` or `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\PawnIO` (whichever exists). This will provide you with the path where PawnIO is installed.
+Read the `InstallLocation` value from `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\PawnIO`. This will provide you with the path where PawnIO is installed.
 
 ## 2. Load PawnIOLib
 
 Dynamically load PawnIOLib using `LoadLibrary` or your language's equivalent:
 
 ```c
-lib = LoadLibrary(Install_Dir + "PawnIOLib");
+lib = LoadLibrary(InstallLocation + "PawnIOLib");
 ```
 
 ## 3. Resolve functions
