@@ -1,6 +1,6 @@
 ## 1. Find if and where PawnIO is installed
 
-Read the `InstallLocation` value from `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\PawnIO`. This will provide you with the path where PawnIO is installed.
+Read the `InstallLocation` value from `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\PawnIO`. This will provide you with the path where PawnIO is installed. As a fallback, `%ProgramFiles%\PawnIO` can be used, as the installer does not allow changing the install path.
 
 ## 2. Load PawnIOLib
 
